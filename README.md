@@ -97,7 +97,7 @@ Power shell,automation and cryptography
 Feel free to reach out to me through any of the following platforms:
 
 - 📧 **Email**: [rafacablr@outlook.com](mailto:rafacablr@outlook.com)
-- 📱 **Phone**: [+1-512-919-2239](tel:+737-312-8162)
+- 📱 **Phone**: [737-312-8162](tel:+737-312-8162)
 - 💼 **LinkedIn**: [Rafael C.](https://www.linkedin.com/in/rafacablr/)
 - 🐦 **Twitter**: [@rafcablr](https://twitter.com/rafacablr)
 
