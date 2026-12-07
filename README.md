@@ -26,7 +26,7 @@
  
  - <a href="https://github.com/rafa0c/CIA-Triad">CIA Triad documentation</a>
  - <a href="https://github.com/rafa0c/"> file integrity monitor</a>
- - <a href="https://github.com/rafa0c/"> vulnerability management lab</a>
+ - <a href="https://github.com/rafa0c/vulnerability-Management-Lab"> vulnerability management lab</a>
 
 
 
