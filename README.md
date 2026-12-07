@@ -20,7 +20,7 @@
 
 📜 **PowerShells**
 
-- <a href="https://github.com/rafa0c/">PowerShell Security scripts</a>
+- <a href="https://github.com/rafa0c/PowerShell-scripts">PowerShell Security scripts</a>
 
  📒  **Cybersecurity Documentation**
  
