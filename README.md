@@ -18,7 +18,7 @@
 
 - <a href="https://github.com/rafa0c/Python/tree/master">Python Security scripts</a>
 
-💻 **PowerShells**
+	📜 **PowerShells**
 
 - <a href="https://github.com/rafa0c/">PowerShell Security scripts</a>
 
